@@ -25,23 +25,23 @@ Unlike standard chat apps, this project is engineered to showcase low-level syst
    ```bash
    cd server
    Install dependencies:
-
-Bash
-npm install
-Start the server:
-
-Bash
+   ```
+   Start the server:
 npm start
+
 Frontend Setup
 Navigate to the client directory:
-
-Bash
 cd client
-Install dependencies:
 
-Bash
+Install dependencies:
 npm install
+
 Start the development server:
+npm run dev
+
+📝 License
+This project is for educational purposes as part of the Faculty of Computers and Information curriculum.
+   
 
 Bash
 npm run dev
