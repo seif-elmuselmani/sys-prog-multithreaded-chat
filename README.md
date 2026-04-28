@@ -21,29 +21,38 @@ Unlike standard chat apps, this project is engineered to showcase low-level syst
 ## ⚙️ Installation & Setup
 
 ### Backend Setup
+
 1. Navigate to the server directory:
-   ```bash
-   cd server
-   Install dependencies:
-   ```
-   Start the server:
-npm start
+```bash
+cd server
+```
 
-Frontend Setup
-Navigate to the client directory:
-cd client
-
-Install dependencies:
+2. Install dependencies:
+```bash
 npm install
+```
 
-Start the development server:
+3. Start the server:
+```bash
+npm start
+```
+
+### Frontend Setup
+
+1. Navigate to the client directory:
+```bash
+cd client
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
 npm run dev
+```
 
-📝 License
-This project is for educational purposes as part of the Faculty of Computers and Information curriculum.
-   
-
-Bash
-npm run dev
-📝 License
+## 📝 License
 This project is for educational purposes as part of the Faculty of Computers and Information curriculum.
